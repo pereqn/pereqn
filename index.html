@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RealEstate Quick Report — MVP</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- jsPDF and html2canvas from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <h1>Быстрый PDF-отчёт по квартире</h1>
+    <p class="subtitle">MVP — генерируй брендированный PDF прямо в браузере (бесплатно, без сервера).</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>Ввод данных</h2>
+      <form id="dataForm">
+        <label>Адрес / ссылка на объявление<br><input id="address" placeholder="ул. Пушкина, д. 10 или ссылка" /></label>
+        <label>Цена (₽)<br><input id="price" type="number" value="6500000" /></label>
+        <label>Медианная цена по району (₽)<br><input id="median" type="number" value="7000000" /></label>
+        <label>Среднее время продажи в районе (дней)<br><input id="avgDays" type="number" value="45" /></label>
+        <label>Площадь (м²)<br><input id="area" type="number" value="45" /></label>
+        <div class="actions">
+          <button type="button" id="generateBtn">Сгенерировать PDF</button>
+          <button type="button" id="previewBtn">Предпросмотр</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Отчёт (пример)</h2>
+      <div id="report" class="report">
+        <!-- Report content will be injected here -->
+        <div class="brand">BRAND NAME</div>
+        <h3 id="r_address">—</h3>
+        <div class="row">
+          <div><strong>Цена:</strong> <span id="r_price">—</span></div>
+          <div><strong>Площадь:</strong> <span id="r_area">—</span> м²</div>
+        </div>
+        <div class="metric"><strong>Индекс ликвидности:</strong> <span id="r_liq">—</span></div>
+        <p id="r_comment">—</p>
+        <footer class="report-footer">Автоматизированный PDF-отчёт • MVP</footer>
+      </div>
+      <div class="hint">После генерации PDF можно скачать файл и переслать в Telegram / email.</div>
+      <div class="share-actions">
+        <button id="shareBtn">Поделиться (если поддерживается)</button>
+        <a id="tgShare" class="tg-link" target="_blank">Поделиться в Telegram (откроется окно отправки)</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Инструкция (коротко)</h2>
+      <ol>
+        <li>Заполни данные и нажми <em>Сгенерировать PDF</em>.</li>
+        <li>Скачай получившийся файл (на iPhone — он появится в «Файлы» → «Загрузки»).</li>
+        <li>Перешли файл в Telegram / отправь клиенту.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

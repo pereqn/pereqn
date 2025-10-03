@@ -1,0 +1,27 @@
+
+:root{
+  --bg:#fafafa;
+  --panel:#fff;
+  --accent:#111;
+  --gold:#c49a48;
+}
+body{font-family: system-ui, -apple-system, "Helvetica Neue", Arial; background:var(--bg); color:var(--accent); margin:0; padding:0}
+.hero{background:linear-gradient(90deg,#000 0%, #111 100%); color:white; padding:28px 16px; text-align:center}
+.hero h1{margin:0;font-size:20px}
+.hero .subtitle{opacity:0.8;margin-top:6px;font-size:13px}
+.container{max-width:980px;margin:18px auto;padding:0 12px}
+.panel{background:var(--panel); padding:14px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-bottom:12px}
+label{display:block;margin:10px 0;font-size:14px}
+input{width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;font-size:14px}
+.actions{margin-top:10px;display:flex;gap:8px}
+button{background:var(--gold);border:none;padding:10px 12px;border-radius:8px;color:#050505;font-weight:600;cursor:pointer}
+.report{background:linear-gradient(180deg,#0b0b0b,#070707);color:#f5e9d6;padding:18px;border-radius:8px;min-height:180px}
+.report .brand{font-weight:800;color:var(--gold);letter-spacing:1px}
+.report h3{margin:10px 0}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.metric{margin:12px 0;font-size:16px}
+.report-footer{font-size:12px;opacity:0.8;margin-top:18px}
+.hint{font-size:13px;opacity:0.8;margin-top:8px}
+.tg-link{display:inline-block;margin-top:10px;color:var(--gold);text-decoration:underline}
+.share-actions{margin-top:8px}
+.footer-small{font-size:12px;color:#666;margin-top:6px}
